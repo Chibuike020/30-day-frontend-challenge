@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Weekly Class Timetable</title>
+</head>
+<body>
+    <h1>DAVEEYNE HIGH SCHOOL</h1>
+    <h2>WEEKLY CLASS TIMETABLE</h2>
+    <h3>2026/2027 ACADEMIC SESSION</h3>
+    <table border="1">
+        <caption>My Weekly Class Timetable</caption>
+        <thead>
+            <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Monday</th>
+                <th scope="col">Tuesday</th>
+                <th scope="col">Wednesday</th>
+                <th scope="col">Thursday</th>
+                <th scope="col">Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">8:00-9:00</th>
+                <td>Mathematics</td>
+                <td>English</td>
+                <td>Biology</td>
+                <td>Chemistry</td>
+                <td>Physics</td>
+            </tr>
+            <tr>
+                <th scope="row">9:00-10:00</th>
+                <td>Computer Science</td>
+                <td>Mathematics</td>
+                <td>Physics</td>
+                <td>Biology</td>
+                <td>Chemistry</td>
+            </tr>
+            <tr>
+                <th scope="row">10:00-10:30</th>
+                <td colspan="5" align="center"><strong>LONG BREAK</strong></td>
+            </tr>
+            <tr>
+                <th scope="row">10:30-11:30</th>
+                <td rowspan="2">English</td>
+                <td>History</td>
+                <td>Geography</td>
+                <td>Mathematics</td>
+                <td>Computer Science</td>
+            </tr>
+            <tr>
+                <th scope="row">11:30-12:30</th>
+                <td>Mathematics</td>
+                <td>English</td>
+                <td>Biology</td>
+                <td>Chemistry</td>
+            </tr>
+            <tr>
+                <th scope="row">12:30-1:00</th>
+                <td colspan="5" align="center"><strong>SHORT BREAK</strong></td>
+            </tr>
+            <tr>
+                <th scope="row">1:00-2:00</th>
+                <td>Physics</td>
+                <td>Computer Science</td>
+                <td>Mathematics</td>
+                <td>English</td>
+                <td>Biology</td>
+            </tr>
+            <tr>
+                <th scope="row">2:00-3:00</th>
+                <td>History</td>
+                <td>Geography</td>
+                <td>Chemistry</td>
+                <td>Physics</td>
+                <td>Mathematics</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="6" align="center"><strong>SCIENCE DEPARTMENT</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
