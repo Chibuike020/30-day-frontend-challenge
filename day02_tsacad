@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Things</title>
+  </head>
+  <body>
+    <h1>My Favorite Things</h1>
+    <!-- This section contains my hobbies -->
+    <h2>Hobbies</h2>
+    <p>
+      I enjoy reading, coding, listening to music and playing football.
+      <strong>Coding</strong> is important to me because I want to become a skilled developer.
+      I also enjoy <em>learning new things</em> and discovering new ideas. 
+      My favorite hobby is <mark>coding</mark>.
+    </p>
+    <ul>
+      <li>Reading</li>
+      <li>Coding</li>
+      <li>Playing football</li>
+      <li>Listening to music</li>
+    </ul>
+    <h2>My Favorite Foods</h2>
+    <ul>
+      <li>Rice
+      <ul>
+        <li>Jollof rice</li>
+        <li>Fried rice</li>
+      </ul>
+      </li>
+      <li>Soup
+        <ul>
+          <li>Egusi soup</li>
+          <li>Vegetable soup</li>
+        </ul>
+      </li>
+    </ul>
+    <hr>
+    <h2>My Goals</h2>
+    <p>Here are the three goals I want to achieve:</p>
+    <ol>
+      <li>Become a successful Chemical Engineer.</li>
+      <li>Become a skilled Software developer</li>
+      <li>Build innovative projects that solve real-world problems.</li>
+    </ol>
+  </body>
+</html>
